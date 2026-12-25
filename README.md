@@ -21,5 +21,5 @@ npm run dev
 ## Deploy (Free Tier — Zero Backend)
 Deploy directly to **Vercel** or **Cloudflare Pages** (`npm run build`, output directory `dist`).
 
-## License
-MIT License. See [LICENSE](./LICENSE).
+## License & Credits
+MIT License. See [LICENSE](./LICENSE). Built on top of an MIT-licensed Three.js procedural building/massing kernel (original copyright retained in `LICENSE`).

@@ -161,7 +161,7 @@ export const SpaceEstimatorCard: React.FC<SpaceEstimatorCardProps> = ({
 
           <div className="estimator-credit">
             <span>BoothCraft Studio</span>
-            <span>By Jeff Mutugi</span>
+            <span>3D Massing &amp; PBR</span>
           </div>
         </div>
       )}
